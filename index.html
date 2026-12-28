@@ -1,1 +1,20 @@
-
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Konfirmasi Kehadiran - Perayaan Natal SIMP Surabaya 2026</title>
+  <style>
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; }
+    iframe { width: 100%; height: 100%; border: none; }
+  </style>
+</head>
+<body>
+  <iframe id="appFrame"></iframe>
+  <script>
+    const baseUrl = "https://script.google.com/macros/s/AKfycbx8A_QL4QDtle_c05aa6LbC0P1FpbyOLB0Sx1BbbBavpEdo_hNQCPUAPY3sqRuZNyaq/exec";
+    const params = window.location.search;
+    document.getElementById("appFrame").src = baseUrl + params;
+  </script>
+</body>
+</html>
